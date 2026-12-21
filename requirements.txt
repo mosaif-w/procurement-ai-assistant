@@ -1,0 +1,26 @@
+# AI and search
+ollama
+fastembed
+rank-bm25
+# Reading documents and scans
+pymupdf
+rapidocr
+onnxruntime
+# Data, forecasting and anomalies
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+# Reports
+matplotlib
+openpyxl
+reportlab
+# Live web research
+httpx
+beautifulsoup4
+ddgs
+# Validation, UI and tests
+pydantic
+streamlit
+pytest

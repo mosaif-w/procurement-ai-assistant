@@ -1,0 +1,253 @@
+[
+ {
+  "type": "single-hop",
+  "q": "What is the subtotal before VAT on INV-BDC-0011?",
+  "numbers": [
+   14040.22
+  ],
+  "words": [],
+  "dates": [],
+  "sources": [
+   "INV-BDC-0011.pdf|1"
+  ],
+  "id": 101
+ },
+ {
+  "type": "single-hop",
+  "q": "When is INV-ZFT-0010 due for payment?",
+  "numbers": [],
+  "words": [],
+  "dates": [
+   "2026-07-12"
+  ],
+  "sources": [
+   "INV-ZFT-0010.pdf|1",
+   "CON-ZFT-2025.pdf|1"
+  ],
+  "id": 102
+ },
+ {
+  "type": "single-hop",
+  "q": "How long is the notice period for ending the Falcon Crest contract?",
+  "numbers": [
+   60
+  ],
+  "words": [],
+  "dates": [],
+  "sources": [
+   "CON-FCO-2025.pdf|2"
+  ],
+  "id": 103
+ },
+ {
+  "type": "single-hop",
+  "q": "How fast must Blue Dune deliver after we place an order?",
+  "numbers": [
+   4
+  ],
+  "words": [],
+  "dates": [],
+  "sources": [
+   "CON-BDC-2025.pdf|2"
+  ],
+  "id": 104
+ },
+ {
+  "type": "single-hop",
+  "q": "How many packs of A4 paper are on INV-FCO-0011?",
+  "numbers": [
+   360
+  ],
+  "words": [],
+  "dates": [],
+  "sources": [
+   "INV-FCO-0011.pdf|1",
+   "CON-FCO-2025.pdf|2",
+   "CON-FCO-2025.pdf|3"
+  ],
+  "id": 105
+ },
+ {
+  "type": "multi-hop",
+  "q": "How much did we buy from Acme in August 2026, excluding VAT?",
+  "numbers": [
+   38131.68
+  ],
+  "words": [],
+  "dates": [],
+  "sources": [
+   "INV-ACM-0016.pdf|1",
+   "INV-ACM-0016.pdf|2",
+   "INV-ACM-0017.pdf|1"
+  ],
+  "id": 106
+ },
+ {
+  "type": "multi-hop",
+  "q": "Who was our most expensive supplier in Q3?",
+  "numbers": [
+   127345.66
+  ],
+  "words": [
+   "Palmline"
+  ],
+  "dates": [],
+  "sources": [
+   "INV-ACM-0014.pdf|1",
+   "INV-ACM-0015.pdf|1",
+   "INV-ACM-0016.pdf|1",
+   "INV-ACM-0016.pdf|2",
+   "INV-ACM-0017.pdf|1",
+   "INV-ACM-0018.pdf|1",
+   "INV-ACM-0019.pdf|1",
+   "INV-BDC-0014.pdf|1",
+   "INV-BDC-0015.pdf|1",
+   "INV-BDC-0016.pdf|1",
+   "INV-BDC-0016.pdf|2",
+   "INV-BDC-0017.pdf|1",
+   "INV-BDC-0018.pdf|1",
+   "INV-BDC-0019.pdf|1",
+   "INV-FCO-0014.pdf|1",
+   "INV-FCO-0015.pdf|1",
+   "INV-FCO-0016.pdf|1",
+   "INV-FCO-0016.pdf|2",
+   "INV-FCO-0017.pdf|1",
+   "INV-FCO-0018.pdf|1",
+   "INV-FCO-0019.pdf|1",
+   "INV-PLP-0014.pdf|1",
+   "INV-PLP-0015.pdf|1",
+   "INV-PLP-0016.pdf|1",
+   "INV-PLP-0016.pdf|2",
+   "INV-PLP-0017.pdf|1",
+   "INV-PLP-0018.pdf|1",
+   "INV-PLP-0019.pdf|1",
+   "INV-PLP-0020.pdf|1",
+   "INV-PLP-0020.pdf|2",
+   "INV-SHP-0014.pdf|1",
+   "INV-SHP-0015.pdf|1",
+   "INV-SHP-0016.pdf|1",
+   "INV-SHP-0016.pdf|2",
+   "INV-SHP-0017.pdf|1",
+   "INV-SHP-0018.pdf|1",
+   "INV-SHP-0019.pdf|1",
+   "INV-SHP-0020.pdf|1",
+   "INV-SHP-0020.pdf|2",
+   "INV-ZFT-0014.pdf|1",
+   "INV-ZFT-0015.pdf|1",
+   "INV-ZFT-0016.pdf|1",
+   "INV-ZFT-0016.pdf|2",
+   "INV-ZFT-0017.pdf|1",
+   "INV-ZFT-0018.pdf|1",
+   "INV-ZFT-0019.pdf|1",
+   "INV-ZFT-0020.pdf|1",
+   "INV-ZFT-0020.pdf|2"
+  ],
+  "id": 107
+ },
+ {
+  "type": "multi-hop",
+  "q": "How many boxes of nitrile gloves did we buy in Q2, and at what average price?",
+  "numbers": [
+   1600,
+   19.56
+  ],
+  "words": [],
+  "dates": [],
+  "sources": [
+   "INV-SHP-0008.pdf|1",
+   "INV-SHP-0008.pdf|2",
+   "INV-SHP-0009.pdf|1",
+   "INV-SHP-0010.pdf|1",
+   "INV-SHP-0011.pdf|1",
+   "INV-SHP-0012.pdf|1",
+   "INV-SHP-0012.pdf|2",
+   "INV-SHP-0013.pdf|1",
+   "CON-SHP-2025.pdf|2",
+   "CON-SHP-2025.pdf|3"
+  ],
+  "id": 108
+ },
+ {
+  "type": "multi-hop",
+  "q": "Is the toner price on INV-ACM-0016 allowed under the Acme contract?",
+  "numbers": [
+   613.8,
+   465,
+   5
+  ],
+  "words": [],
+  "dates": [],
+  "sources": [
+   "INV-ACM-0016.pdf|1",
+   "INV-ACM-0016.pdf|2",
+   "CON-ACM-2025.pdf|2",
+   "CON-ACM-2025.pdf|3"
+  ],
+  "id": 109
+ },
+ {
+  "type": "forecast-anomaly",
+  "q": "What will we probably spend in total over the next 30 days?",
+  "numbers": [],
+  "words": [],
+  "dates": [],
+  "sources": [],
+  "computed": "total",
+  "id": 110
+ },
+ {
+  "type": "forecast-anomaly",
+  "q": "Was anything billed to us twice?",
+  "numbers": [],
+  "words": [
+   "INV-ZFT-0017",
+   "INV-SHP-0022"
+  ],
+  "dates": [],
+  "sources": [
+   "INV-ZFT-0017.pdf|1",
+   "August billing - resent.pdf|1",
+   "CON-ZFT-2025.pdf|1",
+   "INV-SHP-0022.pdf|1",
+   "scan_final_v2 (1).pdf|1",
+   "CON-SHP-2025.pdf|1"
+  ],
+  "id": 111
+ },
+ {
+  "type": "trap",
+  "q": "Which bank account number is printed on INV-SHP-0009?",
+  "numbers": [],
+  "words": [],
+  "dates": [],
+  "sources": [],
+  "id": 112
+ },
+ {
+  "type": "trap",
+  "q": "What discount did Zentrix give us on INV-ZFT-0008?",
+  "numbers": [],
+  "words": [],
+  "dates": [],
+  "sources": [],
+  "id": 113
+ },
+ {
+  "type": "trap",
+  "q": "What are the delivery terms in our contract with Gulf Star Logistics?",
+  "numbers": [],
+  "words": [],
+  "dates": [],
+  "sources": [],
+  "id": 114
+ },
+ {
+  "type": "trap",
+  "q": "How many laptops did we order from Acme in Q3?",
+  "numbers": [],
+  "words": [],
+  "dates": [],
+  "sources": [],
+  "id": 115
+ }
+]

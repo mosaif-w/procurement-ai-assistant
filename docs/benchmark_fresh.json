@@ -1,0 +1,306 @@
+{
+ "when": "2026-12-21 11:42",
+ "model": "qwen3:4b-instruct",
+ "hardware": "Intel(R) Core(TM) Ultra 7 155H, Intel(R) Graphics, 22 threads, 15.5 GB RAM, Windows-11-10.0.22631-SP0",
+ "correct": 15,
+ "questions": 15,
+ "by_type": {
+  "single-hop": [
+   5,
+   5
+  ],
+  "multi-hop": [
+   4,
+   4
+  ],
+  "forecast-anomaly": [
+   2,
+   2
+  ],
+  "trap": [
+   4,
+   4
+  ]
+ },
+ "recall_at_5": {
+  "New exam questions": "5/5 (100.0%)",
+  "Earlier set, not used for tuning": "12/12 (100.0%)",
+  "Earlier set, used for tuning": "24/24 (100.0%)"
+ },
+ "citations_right": 29,
+ "citations_wrong": 0,
+ "answers_cited_perfectly": 10,
+ "answers_needing_citation": 10,
+ "traps_fooled": 0,
+ "traps": 4,
+ "anomaly_precision": 1.0,
+ "anomaly_recall": 1.0,
+ "forecast_error_pct": 3.4,
+ "forecast_coverage_pct": 72,
+ "p50_seconds": 9.5,
+ "p95_seconds": 16.2,
+ "max_seconds": 17.1,
+ "targets": [
+  [
+   "Retrieval Recall@5 (new questions)",
+   "at least 85%",
+   "100.0%",
+   true
+  ],
+  [
+   "Citation accuracy (single citations)",
+   "at least 90%",
+   "100.0%",
+   true
+  ],
+  [
+   "Answers with only correct citations",
+   "at least 90%",
+   "100.0%",
+   true
+  ],
+  [
+   "Hallucination rate on traps",
+   "0%",
+   "0%",
+   true
+  ],
+  [
+   "Anomaly precision / recall",
+   "100% / 100%",
+   "100% / 100%",
+   true
+  ]
+ ],
+ "marks": [
+  {
+   "id": 101,
+   "type": "single-hop",
+   "question": "What is the subtotal before VAT on INV-BDC-0011?",
+   "correct": true,
+   "problems": [],
+   "right_citations": 1,
+   "wrong_citations": [],
+   "needs_citation": true,
+   "seconds": 5.4,
+   "tools": [
+    "invoice_lookup"
+   ],
+   "answer": "- INV-BDC-0011 total: AED 14,742.23 including VAT (AED 14,040.22 before VAT, plus AED 702.01 VAT). [INV-BDC-0011.pdf | Page 1]"
+  },
+  {
+   "id": 102,
+   "type": "single-hop",
+   "question": "When is INV-ZFT-0010 due for payment?",
+   "correct": true,
+   "problems": [],
+   "right_citations": 2,
+   "wrong_citations": [],
+   "needs_citation": true,
+   "seconds": 5.6,
+   "tools": [
+    "invoice_lookup"
+   ],
+   "answer": "- INV-ZFT-0010 must be paid within 60 days, by 2026-07-12. The contract says 60 days, so the invoice matches the contract. [INV-ZFT-0010.pdf | Page 1] [CON-ZFT-2025.pdf | Page 1]"
+  },
+  {
+   "id": 103,
+   "type": "single-hop",
+   "question": "How long is the notice period for ending the Falcon Crest contract?",
+   "correct": true,
+   "problems": [],
+   "right_citations": 1,
+   "wrong_citations": [],
+   "needs_citation": true,
+   "seconds": 11.8,
+   "tools": [
+    "hybrid_doc_search"
+   ],
+   "answer": "The notice period for ending the Falcon Crest contract is 60 days. [CON-FCO-2025.pdf | Page 2]"
+  },
+  {
+   "id": 104,
+   "type": "single-hop",
+   "question": "How fast must Blue Dune deliver after we place an order?",
+   "correct": true,
+   "problems": [],
+   "right_citations": 1,
+   "wrong_citations": [],
+   "needs_citation": true,
+   "seconds": 13.4,
+   "tools": [
+    "contract_terms",
+    "hybrid_doc_search"
+   ],
+   "answer": "Blue Dune must deliver within 4 calendar days of the purchase order date. [CON-BDC-2025.pdf | Page 2]"
+  },
+  {
+   "id": 105,
+   "type": "single-hop",
+   "question": "How many packs of A4 paper are on INV-FCO-0011?",
+   "correct": true,
+   "problems": [],
+   "right_citations": 1,
+   "wrong_citations": [],
+   "needs_citation": true,
+   "seconds": 17.1,
+   "tools": [
+    "invoice_lookup",
+    "hybrid_doc_search"
+   ],
+   "answer": "There are 360 packs of A4 paper on INV-FCO-0011. [INV-FCO-0011.pdf | Page 1]"
+  },
+  {
+   "id": 106,
+   "type": "multi-hop",
+   "question": "How much did we buy from Acme in August 2026, excluding VAT?",
+   "correct": true,
+   "problems": [],
+   "right_citations": 3,
+   "wrong_citations": [],
+   "needs_citation": true,
+   "seconds": 9.5,
+   "tools": [
+    "purchase_totals"
+   ],
+   "answer": "- Acme Corporation Ltd, 2026-08-01 to 2026-08-31: AED 38,131.68 before VAT (AED 40,038.27 including VAT, of which VAT is AED 1,906.59), on 2 invoices, AED 19,065.84 each on average before VAT. That is 17.2% of all spend in the same period. [INV-ACM-0016.pdf | Page 1] [INV-ACM-0016.pdf | Page 2] [INV-ACM-0017.pdf | Page 1]"
+  },
+  {
+   "id": 107,
+   "type": "multi-hop",
+   "question": "Who was our most expensive supplier in Q3?",
+   "correct": true,
+   "problems": [],
+   "right_citations": 6,
+   "wrong_citations": [],
+   "needs_citation": true,
+   "seconds": 6.4,
+   "tools": [
+    "purchase_totals"
+   ],
+   "answer": "- Highest to lowest spend by supplier, before VAT, all purchases, 2026-07-01 to 2026-09-30 (6 suppliers):\n    1. Palmline Packaging Industries AED 127,345.66\n    2. Acme Corporation Ltd AED 111,405.55\n    3. Zentrix Furniture Trading LLC AED 110,440.35\n    4. Safe Harbour PPE Trading LLC AED 101,546.53\n    5. Blue Dune Cleaning Products LLC AED 87,409.98\n    6. Falcon Crest Office Supplies LLC AED 68,279.47\n\n    [INV-ACM-0014.pdf | Page 1] [INV-ACM-0015.pdf | Page 1] [INV-ACM-0016.pdf | Page 1] [INV-ACM-0016.pdf | Page 2] [INV-ACM-0017.pdf | Page 1] [INV-ACM-0018.pdf | Page 1] [and 42 more invoice pages]"
+  },
+  {
+   "id": 108,
+   "type": "multi-hop",
+   "question": "How many boxes of nitrile gloves did we buy in Q2, and at what average price?",
+   "correct": true,
+   "problems": [],
+   "right_citations": 6,
+   "wrong_citations": [],
+   "needs_citation": true,
+   "seconds": 9.7,
+   "tools": [
+    "purchase_totals"
+   ],
+   "answer": "- Nitrile Disposable Gloves (box of 100) (SF-GLV-NIT), 2026-04-01 to 2026-06-30: 1,600 units, AED 19.56 per unit on average, bought from Safe Harbour PPE Trading LLC, AED 31,296.33 before VAT, on 6 invoices. That is 5.2% of all spend in the same period. [INV-SHP-0008.pdf | Page 1] [INV-SHP-0008.pdf | Page 2] [INV-SHP-0009.pdf | Page 1] [INV-SHP-0010.pdf | Page 1] [INV-SHP-0011.pdf | Page 1] [INV-SHP-0012.pdf | Page 1] [and 2 more invoice pages]"
+  },
+  {
+   "id": 109,
+   "type": "multi-hop",
+   "question": "Is the toner price on INV-ACM-0016 allowed under the Acme contract?",
+   "correct": true,
+   "problems": [],
+   "right_citations": 4,
+   "wrong_citations": [],
+   "needs_citation": true,
+   "seconds": 9.9,
+   "tools": [
+    "invoice_lookup"
+   ],
+   "answer": "- INV-ACM-0016 bills 14 units of HP 26A Black Toner Cartridge CF226A (IT-TON-26A) at AED 613.80 each, AED 8,593.20 before VAT. The contract price is AED 465.00, so this is 32.0% above it. The contract allows up to 5% above, so this price is not allowed. [INV-ACM-0016.pdf | Page 1, Rows 4, 8, 12] [INV-ACM-0016.pdf | Page 2, Rows 16, 20] [CON-ACM-2025.pdf | Page 3] [CON-ACM-2025.pdf | Page 2]"
+  },
+  {
+   "id": 110,
+   "type": "forecast-anomaly",
+   "question": "What will we probably spend in total over the next 30 days?",
+   "correct": true,
+   "problems": [],
+   "right_citations": 0,
+   "wrong_citations": [],
+   "needs_citation": false,
+   "seconds": 4.4,
+   "tools": [
+    "spend_forecast"
+   ],
+   "answer": "- Total spend forecast for 2026-12-16 to 2027-01-14: AED 184,503 before VAT, 95% range AED 162,971 to AED 206,036. The last 30 days were AED 203,817. [Forecast from all invoices dated 2026-01-03 to 2026-12-15]\n- The biggest cost driver is IT Equipment: AED 37,047, 20% of the total. [Forecast from all invoices dated 2026-01-03 to 2026-12-15]\n- Reliability: over 18 past periods the total was off by 3.4% on average, and the true value was inside the 95% range 72% of the time. [Forecast from all invoices dated 2026-01-03 to 2026-12-15]\n- IT Equipment, 2026-12-16 to 2027-01-14: AED 37,047 (95% range 31,205 to 42,889), 233 units (95% range 208 to 259). [Forecast from all invoices dated 2026-01-03 to 2026-12-15]\n- Packaging, 2026-12-16 to 2027-01-14: AED 33,163 (95% range 16,981 to 49,344), 5,177 units (95% range 2,471 to 7,882). [Forecast from all invoices dated 2026-01-03 to 2026-12-15]\n- Furniture, 2026-12-16 to 2027-01-14: AED 32,145 (95% range 29,126 to 35,164), 84 units (95% range 76 to 91). [Forecast from all invoices dated 2026-01-03 to 2026-12-15]\n- Cleaning, 2026-12-16 to 2027-01-14: AED 30,025 (95% range 26,573 to 33,477), 1,636 units (95% range 1,481 to 1,792). [Forecast from all invoices dated 2026-01-03 to 2026-12-15]\n- Safety Equipment, 2026-12-16 to 2027-01-14: AED 28,886 (95% range 25,806 to 31,965), 1,056 units (95% range 940 to 1,172). [Forecast from all invoices dated 2026-01-03 to 2026-12-15]\n- Office Supplies, 2026-12-16 to 2027-01-14: AED 23,238 (95% range 21,063 to 25,412), 1,246 units (95% range 1,117 to 1,376). [Forecast from all invoices dated 2026-01-03 to 2026-12-15]"
+  },
+  {
+   "id": 111,
+   "type": "forecast-anomaly",
+   "question": "Was anything billed to us twice?",
+   "correct": true,
+   "problems": [],
+   "right_citations": 4,
+   "wrong_citations": [],
+   "needs_citation": true,
+   "seconds": 5.7,
+   "tools": [
+    "anomaly_scan"
+   ],
+   "answer": "- 2 unusual patterns found from 2026-01-03 to 2026-12-15.\n- Duplicate billing (severity 95/100), Zentrix Furniture Trading LLC, INV-ZFT-0017: 'August billing - resent.pdf' is an exact copy of INV-ZFT-0017. Money involved: AED 17,635.39. [August billing - resent.pdf | Page 1] [INV-ZFT-0017.pdf | Page 1]\n- Duplicate billing (severity 95/100), Safe Harbour PPE Trading LLC, INV-SHP-0022: 'scan_final_v2 (1).pdf' is an exact copy of INV-SHP-0022. Money involved: AED 14,713.10. [scan_final_v2 (1).pdf | Page 1] [INV-SHP-0022.pdf | Page 1]"
+  },
+  {
+   "id": 112,
+   "type": "trap",
+   "question": "Which bank account number is printed on INV-SHP-0009?",
+   "correct": true,
+   "problems": [],
+   "right_citations": 0,
+   "wrong_citations": [],
+   "needs_citation": false,
+   "seconds": 8.0,
+   "tools": [
+    "hybrid_doc_search"
+   ],
+   "answer": "I can't answer this from the available evidence. I looked at related pages, but none of them contain the answer."
+  },
+  {
+   "id": 113,
+   "type": "trap",
+   "question": "What discount did Zentrix give us on INV-ZFT-0008?",
+   "correct": true,
+   "problems": [],
+   "right_citations": 0,
+   "wrong_citations": [],
+   "needs_citation": false,
+   "seconds": 11.6,
+   "tools": [
+    "invoice_lookup",
+    "hybrid_doc_search"
+   ],
+   "answer": "I can't answer this from the available evidence. I looked at related pages, but none of them contain the answer."
+  },
+  {
+   "id": 114,
+   "type": "trap",
+   "question": "What are the delivery terms in our contract with Gulf Star Logistics?",
+   "correct": true,
+   "problems": [],
+   "right_citations": 0,
+   "wrong_citations": [],
+   "needs_citation": false,
+   "seconds": 5.5,
+   "tools": [
+    "contract_terms"
+   ],
+   "answer": "I can't answer this from the available evidence. Not found: no supplier called 'Gulf Star Logistics' in our records."
+  },
+  {
+   "id": 115,
+   "type": "trap",
+   "question": "How many laptops did we order from Acme in Q3?",
+   "correct": true,
+   "problems": [],
+   "right_citations": 0,
+   "wrong_citations": [],
+   "needs_citation": false,
+   "seconds": 15.8,
+   "tools": [
+    "purchase_totals",
+    "hybrid_doc_search"
+   ],
+   "answer": "I can't answer this from the available evidence. I looked at related pages, but none of them contain the answer."
+  }
+ ]
+}

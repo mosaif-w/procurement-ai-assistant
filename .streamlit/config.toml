@@ -1,0 +1,20 @@
+[server]
+address = "127.0.0.1"
+port = 8502
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#0F4C5C"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F7F8"
+textColor = "#16242E"
+borderColor = "#DCE3E7"
+baseRadius = "8px"
+font = "'Segoe UI', sans-serif"

@@ -1,0 +1,25 @@
+vendor_id,vendor_name,category,tax_number,created_date,payment_terms
+V001,Acme Corporation Ltd,IT Equipment,100000000000011,2024-08-07,30 days
+V002,Acme Corp.,IT Equipment,,11/07/2023,NET30
+V003,ACME Corporation Ltd ,IT Equipment,100000000000011,05-Jan-24,Net 30
+V004,Acme Corp Limited,,,"June 22, 2024",30 days
+V005,Falcon Crest Office Supplies LLC,Office Supplies,100000000000022,2024-04-26,Net 45
+V006,Falcon Crest Office Supplies,Office Supplies,N/A,12/10/2024,45 days
+V007,FALCON CREST OFFICE SUPPLIES L.L.C. ,Office Supplies,100000000000022,17-Sep-23,NET45
+V008,Falcon Crest Off. Supp.,,N/A,"January 17, 2023",Net 45
+V009,Blue Dune Cleaning Products LLC,Cleaning,100000000000033,2023-12-20,Net 30
+V010,Blue Dune Cleaning,Cleaning,,03/11/2024,NET30
+V011,BLUE DUNE CLEANING PRODUCTS ,Cleaning,100000000000033,07-Dec-23,Net 30
+V012,Blue-Dune Cleaning Products L.L.C,,N/A,"February 15, 2023",NET30
+V013,Zentrix Furniture Trading LLC,Furniture,100000000000044,2023-12-13,NET60
+V014,Zentrix Furniture,Furniture,N/A,29/06/2023,NET60
+V015,ZENTRIX FURNITURE TRADING ,Furniture,100000000000044,05-May-24,NET60
+V016,Zentrix Furn. Trdg LLC,,,"July 06, 2023",Net 60
+V017,Palmline Packaging Industries,Packaging,100000000000055,2024-04-13,Net 30
+V018,Palmline Packaging,Packaging,,28/10/2023,Net 30
+V019,PALMLINE PACKAGING IND. ,Packaging,100000000000055,24-Jul-23,Net 30
+V020,Palm Line Packaging Industries,,N/A,"November 20, 2023",NET30
+V021,Safe Harbour PPE Trading LLC,Safety Equipment,100000000000066,2024-02-12,NET45
+V022,Safe Harbour PPE,Safety Equipment,N/A,29/04/2024,Net 45
+V023,SAFEHARBOUR PPE TRADING LLC ,Safety Equipment,100000000000066,24-Oct-24,Net 45
+V024,Safe Harbor PPE Trading,,N/A,"October 20, 2023",Net 45
