@@ -45,7 +45,7 @@ Measured on 21 December 2026 on an Intel Core Ultra 7 155H laptop with built-in 
 | Time per question, 95% are faster (P95) | document it | 20.0 s |
 | Correct answers, 74-question coverage exam (28 kinds of question) | - | 74 of 74 |
 
-The P95 time changes from run to run, partly because the web is live: the last seven full runs gave between 16.8 and 29.3 seconds. The newer savings and report questions are among the slowest.
+The P95 time changes from run to run, partly because the web is live: the last eight full runs gave between 16.8 and 29.9 seconds. The newer savings and report questions are among the slowest.
 
 Full tables: [30-question exam](docs/benchmark.md), [15 extra questions](docs/benchmark_fresh.md) , [30 messy messages](docs/benchmark_messy.md) and [74 questions of every kind](docs/benchmark_coverage.md): totals, counts, shares, differences, rankings, single invoices, contract terms, problems, forecasts, savings, files, follow-ups and questions it must refuse.
 
@@ -188,7 +188,7 @@ The last command reads the documents. Run it again after adding files to `data/r
 
 | Command, after `.venv\Scripts\python.exe` | What it does |
 |---|---|
-| `-m pytest` | 361 automatic tests, about 5 minutes |
+| `-m pytest` | 370 automatic tests, about 4 minutes |
 | `evaluate.py` | The 30-question exam, about 6 minutes |
 | `evaluate.py --fresh` | The 15 extra questions |
 | `scripts\evaluate_traps.py` | The 10 extra trick questions |

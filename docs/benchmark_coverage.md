@@ -2,7 +2,7 @@
 
 Written by `scripts/evaluate_coverage.py`. Do not edit by hand.
 
-74 of 74 correct, across 28 kinds of question. Half the replies took under 7.0 seconds.
+74 of 74 correct, across 28 kinds of question. Half the replies took under 8.9 seconds.
 
 | Right | Kind | Asked | Understood as |
 |---|---|---|---|
@@ -27,7 +27,7 @@ Written by `scripts/evaluate_coverage.py`. Do not edit by hand.
 | yes | item price | What is the average price we paid per HP 26A toner this year? | as typed |
 | yes | item price | What did we pay per unit for the wireless mouse on INV-ACM-0001? | as typed |
 | yes | who sells it | Which supplier sells us copy paper? | Which supplier sells us double A A4 copy paper 80gsm (500 sheets)? |
-| yes | who sells it | who supplies our safety helmets | Which supplier provides the industrial safety helmets? |
+| yes | who sells it | who supplies our safety helmets | Which supplier provides us with industrial safety helmets? |
 | yes | one invoice | When is INV-ZFT-0010 due? | When is invoice INV-ZFT-0010 due? |
 | yes | one invoice | What is the VAT on INV-FCO-0005? | as typed |
 | yes | one invoice | Which items are on invoice INV-BDC-0003? | as typed |
@@ -72,8 +72,8 @@ Written by `scripts/evaluate_coverage.py`. Do not edit by hand.
 | yes | files | make a pdf report on blue dune | Create a PDF report on Blue Dune Cleaning Products LLC. |
 | yes | follow-up | acme spend q1 | How much did we spend with Acme Corporation Ltd in Q1? |
 | yes | follow-up | what about q2 | How much did we spend with Acme Corporation Ltd in Q2? |
-| yes | follow-up | biggest invoice from safe harbour | Which invoice from Safe Harbour PPE Trading LLC is the largest? |
-| yes | follow-up | whats the vat on it | What is the VAT on INV-SHP-0018? |
+| yes | follow-up | biggest invoice from safe harbour | Which is the largest invoice we have received from Safe Harbour PPE Trading LLC? |
+| yes | follow-up | whats the vat on it | What is the VAT on invoice INV-SHP-0018 from Safe Harbour PPE Trading LLC? |
 | yes | not in the documents | What did we spend with Amazon? | as typed |
 | yes | not in the documents | Which employee approved INV-ACM-0003? | as typed |
 | yes | not in the documents | How much did we spend in 2025? | as typed |
